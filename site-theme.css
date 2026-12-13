@@ -88,16 +88,9 @@ td,th{border-color:var(--kcet-rule)!important}
   .section{padding:1.8rem 0!important}
   .section-header{margin-bottom:1.1rem!important}
 }
-@media(prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){--kcet-ink:#e4edf8;--kcet-muted:#b2bfd2;--kcet-paper:#101a29;--kcet-white:#172438;--kcet-rule:#34445c;--kcet-navy:#101b2c;--kcet-green:#48a987;--kcet-green-dark:#27795c}
-  :root:not([data-theme="light"]) .site-header,:root:not([data-theme="light"]) .card,:root:not([data-theme="light"]) .accordion-item,:root:not([data-theme="light"]) .accordion-btn,:root:not([data-theme="light"]) .accordion-panel,:root:not([data-theme="light"]) .meta-item,:root:not([data-theme="light"]) .co-card,:root:not([data-theme="light"]) .quiz-card,:root:not([data-theme="light"]) .agent-assignment{background:#172438!important}
-  :root:not([data-theme="light"]) .nav-menu .nav-link{color:#b2bfd2!important}
-  :root:not([data-theme="light"]) .nav-menu .nav-link:hover,:root:not([data-theme="light"]) .nav-menu .nav-link.active{background:#24364d!important;color:#fff!important}
-  :root:not([data-theme="light"]) input,:root:not([data-theme="light"]) select,:root:not([data-theme="light"]) textarea{background:#101a29!important;color:#e4edf8!important;border-color:#43556e!important}
-  :root:not([data-theme="light"]) th{background:#24364d!important;color:#e4edf8!important}
-  :root:not([data-theme="light"]) .section.bg-light,:root:not([data-theme="light"]) .bg-light,:root:not([data-theme="light"]) .algorithm-studio{background:#132033!important}
-  :root:not([data-theme="light"]) .btn-outline,:root:not([data-theme="light"]) .hero-cta-secondary{background:#172438!important;color:#72c5a6!important}
-}
+/* Explicit light theme: do not switch based on the visitor's device preference. */
+:root{color-scheme:light}
+
 
 /* Tab view: never expose inactive course sections on the home screen. */
 main > section[hidden]{display:none!important}
