@@ -20,8 +20,7 @@
         <img class="kcet-logo" src="assets/kcet-logo.jpg" alt="Krishnasamy College of Engineering & Technology — official KCET logo" width="450" height="89">
       </a>
       <nav class="nav-menu kcet-nav-inner" id="navMenu" aria-label="Course sections">
-        <a href="#overview" class="nav-link active">Overview</a>
-        <a href="#outcomes" class="nav-link">Outcomes</a>
+        <a href="#overview" class="nav-link active" aria-current="page">Home</a>
         <a href="#units" class="nav-link">Units</a>
         <a href="#quiz" class="nav-link">Quiz Bank</a>
         <a href="#assessment" class="nav-link">Assessment</a>
@@ -62,10 +61,7 @@
           </div>
         </div>
       </div>
-    </section>
-
-    <!-- Course Objectives & Outcomes -->
-    <section id="outcomes" class="section">
+    <!-- Objectives & Outcomes are part of the Home tab -->
       <div class="container">
         <div class="section-header">
           <h2>Objectives &amp; Outcomes</h2>
@@ -661,7 +657,7 @@
 <script>
 /* Single-section course navigation: show content only after its tab is selected. */
 (function () {
-  const sectionIds = ["overview","outcomes","units","quiz","assessment","resources","schedule","algorithm-lab","exit-ticket","class-agent"];
+  const sectionIds = ["overview","units","quiz","assessment","resources","schedule","algorithm-lab","exit-ticket","class-agent"];
   const sections = sectionIds.map(id => document.getElementById(id)).filter(Boolean);
   const navLinks = Array.from(document.querySelectorAll("#navMenu a[href^='#']"));
   function showSection(id, updateHistory) {
