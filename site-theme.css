@@ -97,3 +97,6 @@ td,th{border-color:var(--kcet-rule)!important}
   :root:not([data-theme="light"]) .section.bg-light,:root:not([data-theme="light"]) .bg-light,:root:not([data-theme="light"]) .algorithm-studio{background:#132033!important}
   :root:not([data-theme="light"]) .btn-outline,:root:not([data-theme="light"]) .hero-cta-secondary{background:#172438!important;color:#72c5a6!important}
 }
+
+/* Tab view: never expose inactive course sections on the home screen. */
+main > section[hidden]{display:none!important}
