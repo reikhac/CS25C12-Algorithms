@@ -31,7 +31,7 @@ main{width:100%;max-width:1120px;margin:0 auto!important;background:transparent}
 .hero-content{max-width:none}
 .hero-tag{color:var(--kcet-green)!important;font-weight:700;letter-spacing:.035em}
 .hero-section h1{font-size:clamp(2rem,4.3vw,3rem)!important;line-height:1.16;letter-spacing:-.02em}
-.hero-desc{max-width:none;width:100%;white-space:nowrap;color:var(--kcet-muted)!important}
+.hero-desc{display:block;width:100%;max-width:none;margin:.65rem 0 1rem!important;font-size:clamp(.72rem,1.05vw,.9rem)!important;line-height:1.4!important;letter-spacing:-.015em;white-space:nowrap;color:var(--kcet-muted)!important}
 .intro-card p{max-width:100%;text-align:justify;text-justify:inter-word;line-height:1.65}
 .hero-actions{margin:1.3rem 0}
 .hero-cta{border-radius:6px!important;font-weight:700}
@@ -79,7 +79,7 @@ td,th{border-color:var(--kcet-rule)!important}
 .course-footer p{margin:.2rem 0;color:#fff!important}
 .course-footer a{color:#fff!important}
 @media(max-width:760px){
-  .hero-desc{white-space:normal}
+  .hero-desc{white-space:normal;font-size:.85rem!important;line-height:1.5!important}
   html{scroll-padding-top:11rem}
   .nav-container{padding:8px 12px 0!important}
   .course-brand{align-items:flex-start;flex-direction:column;gap:4px}.kcet-logo{width:min(100%,450px);max-height:none}
