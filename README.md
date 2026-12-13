@@ -5,6 +5,9 @@ Independent course website for **CS25C12 – Algorithms**.
 ## Website
 https://reikhac.github.io/CS25C12-Algorithms/
 
+## Design system
+The site uses a shared visual language aligned with the CP25C08-ASTQA course portal: a navy-and-green academic palette, Literata headings, Atkinson Hyperlegible body text, consistent 1120 px content width, responsive section navigation, and a full-width navy footer. The visual overrides are maintained in `site-theme.css`; the original interaction logic remains in `app.js`.
+
 ## Features
 - Course overview, objectives and course outcomes
 - Six-unit syllabus and learning modules
